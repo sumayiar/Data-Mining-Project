@@ -1,4 +1,3 @@
-# Data-Mining-Project
 # Multi-Agent System for EEG-Based Dementia Detection
 
 **Course:** CSC 84040 Data Mining (Fall 2026), CUNY Graduate Center
